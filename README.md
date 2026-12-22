@@ -1,12 +1,22 @@
 # London Knife Crime Analytics and Predictive Hotspot Detection System
 
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://london-knife-crime-analytics-and-predictive-hotspot-detection.streamlit.app/)
+
 An integrated Python analytics and predictive modelling project for exploring recorded knife-crime patterns across London, forecasting monthly borough-level offence counts, ranking potential hotspots and demonstrating text classification through an interactive Streamlit dashboard.
 
 The project covers **32 boroughs**, **48 months (August 2022–July 2026)** and **57,917 recorded offences** within the non-overlapping modelling scope. It supports public-safety analysis and resource-planning research, rather than individual safety assessments or operational policing decisions.
 
+## Live Demo
+
+Explore historical crime trends, borough-level count forecasts, clustering, model evaluation and synthetic text classification through the interactive Streamlit dashboard.
+
+**Live Application:** [Launch London Knife Crime Analytics Dashboard](https://london-knife-crime-analytics-and-predictive-hotspot-detection.streamlit.app/)
+
+Access the dashboard without installing dependencies or running the project locally.
+
 ## Quick Navigation
 
-[Project Overview](#project-overview) · [Technologies Used](#technologies-used) · [Installation & Local Execution](#installation--local-execution) · [Dataset Information](#dataset-information) · [Data Cleaning & Preprocessing](#data-cleaning--preprocessing) · [Exploratory Data Analysis](#exploratory-data-analysis) · [Machine Learning Implementation](#machine-learning-implementation) · [Deep Learning Implementation](#deep-learning-implementation) · [Natural Language Processing](#natural-language-processing) · [Visualizations](#visualizations) · [Streamlit Dashboard](#streamlit-dashboard) · [Model Evaluation & Performance Comparison](#model-evaluation--performance-comparison) · [Key Insights & Findings](#key-insights--findings) · [Repository Structure](#repository-structure) · [Notebook Guide](#notebook-guide) · [Model Training & Integration](#model-training--integration) · [Deployment](#deployment) · [Limitations & Future Improvements](#limitations--future-improvements) · [Author](#author)
+[Live Demo](#live-demo) · [Project Overview](#project-overview) · [Technologies Used](#technologies-used) · [Installation & Local Execution](#installation--local-execution) · [Dataset Information](#dataset-information) · [Data Cleaning & Preprocessing](#data-cleaning--preprocessing) · [Exploratory Data Analysis](#exploratory-data-analysis) · [Machine Learning Implementation](#machine-learning-implementation) · [Deep Learning Implementation](#deep-learning-implementation) · [Natural Language Processing](#natural-language-processing) · [Visualizations](#visualizations) · [Streamlit Dashboard](#streamlit-dashboard) · [Model Evaluation & Performance Comparison](#model-evaluation--performance-comparison) · [Key Insights & Findings](#key-insights--findings) · [Repository Structure](#repository-structure) · [Notebook Guide](#notebook-guide) · [Model Training & Integration](#model-training--integration) · [Deployment](#deployment) · [Limitations & Future Improvements](#limitations--future-improvements) · [Author](#author)
 
 ## Project Overview
 
@@ -376,7 +386,33 @@ The complete notebook can also be opened in Jupyter and executed in order. Keep 
 
 ## Deployment
 
-Commit the repository contents, including datasets, saved models, results, `app.py` and `requirements.txt`, to GitHub. On [Streamlit Community Cloud](https://share.streamlit.io/), select the repository and branch, set the main file to `app.py`, and select Python 3.12. No application secrets are required by the current code. Test the dashboard locally first; cloud deployment has not been verified.
+The application is hosted on Streamlit Community Cloud with GitHub integration.
+
+**Live Application:** [Launch London Knife Crime Analytics Dashboard](https://london-knife-crime-analytics-and-predictive-hotspot-detection.streamlit.app/)
+
+### Deployment Instructions
+
+1. Test the dashboard locally before deploying.
+2. Push the repository contents to GitHub, including datasets, saved models and results.
+3. Ensure `app.py`, `features.py` and `requirements.txt` are in the repository root.
+4. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/).
+5. Select the GitHub repository and branch.
+6. Set the main file path to `app.py`.
+7. Select Python 3.12 in Advanced settings, as recommended by the project.
+8. Click Deploy and check the deployment logs, dependency compatibility and dashboard functionality.
+
+No application secrets are required by the current code.
+
+### Deployment Details
+
+| Parameter | Details |
+|---|---|
+| Hosting Platform | Streamlit Community Cloud |
+| Application Framework | Streamlit |
+| Version Control | GitHub |
+| Python Version | 3.12 (Recommended) |
+| Entry Point | `app.py` |
+| Live Application | [Launch London Knife Crime Analytics Dashboard](https://london-knife-crime-analytics-and-predictive-hotspot-detection.streamlit.app/) |
 
 ## Limitations & Future Improvements
 
